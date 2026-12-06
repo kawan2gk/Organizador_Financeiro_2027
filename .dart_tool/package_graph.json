@@ -1,0 +1,14 @@
+{
+  "roots": [
+    "organizador_financeiro_2027"
+  ],
+  "packages": [
+    {
+      "name": "organizador_financeiro_2027",
+      "version": "1.0.0",
+      "dependencies": [],
+      "devDependencies": []
+    }
+  ],
+  "configVersion": 1
+}
