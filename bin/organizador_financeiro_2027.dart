@@ -359,7 +359,7 @@ Future<void> sugestaoAoMeuPerfil() async {
     print('Seu saldo é de pelo menos R\$ 100,00. Parabéns!');
     print('• Considere destinar 30% do saldo para investimentos: ${formatarReais(investimento)}');
     print('• Considere destinar 20% para a reserva de emergência: ${formatarReais(reserva)}');
-    print('• Os 50% restantes ficam disponíveis para outros objetivos. \\ Use com sabedoria!');
+    print('• Os 50% restantes ficam disponíveis para outros objetivos. \\ Use com sabedoria!');}
    else if (resumo.saldo >= 0) {
     print('Tente economizar e separe uma Reserva de Emegência.');
     print('Evite gastos extremos ou busque obter uma renda extra.');
@@ -367,7 +367,7 @@ Future<void> sugestaoAoMeuPerfil() async {
     print('Seu saldo está negativo.');
     print('Procure economizar, revisar seus gastos e evite');
     print('despesas não essenciais para não se endividar.');
-  }}
+  }
   print('================================================');
 
 
