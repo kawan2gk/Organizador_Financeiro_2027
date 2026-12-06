@@ -334,10 +334,7 @@ Future<void> consultarResumo() async {
 
   if (resumo.despesasPorCategoria.isEmpty) {
     print('Nenhuma despesa cadastrada.');
-  } else {
-    resumo.despesasPorCategoria.forEach((categoria, total) {
-      print('$categoria: ${formatarReais(total)}');
-    });
+  }
   }
   print('================================================');
 }
@@ -352,10 +349,7 @@ Future<void> sugestaoAoMeuPerfil() async {
   print('\nGASTOS POR CATEGORIA');
   if (resumo.despesasPorCategoria.isEmpty) {
     print('Nenhuma despesa cadastrada.');
-  } else {
-    resumo.despesasPorCategoria.forEach((categoria, total) {
-      print('$categoria: ${formatarReais(total)}');
-    });
+  } 
   }
   print('------------------------------------------------');
   print('SUGESTÃO PARA SUA ORGANIZAÇÃO FINANCEIRA');
