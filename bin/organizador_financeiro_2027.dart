@@ -335,9 +335,8 @@ Future<void> consultarResumo() async {
   if (resumo.despesasPorCategoria.isEmpty) {
     print('Nenhuma despesa cadastrada.');
   }
-  }
-  print('================================================');
-
+  
+  print('================================================');}
 
 Future<void> sugestaoAoMeuPerfil() async {
   print('\n========== SUGESTÃO AO MEU PERFIL ==========');
