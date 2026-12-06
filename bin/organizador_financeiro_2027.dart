@@ -319,7 +319,7 @@ void removerMovimentacao() {
 
 Future<ResumoFinanceiro> carregarResumo() async {
   print('Carregando informações financeiras...');
-  await Future.delayed(const Duration(seconds: 2));
+  await Future.delayed(const Duration(seconds: 3));
   return financeiro.calcularResumo();
 }
 
@@ -331,7 +331,7 @@ Future<void> consultarResumo() async {
   print('Total de Despesa: ${formatarReais(resumo.totalDespesas)}');
   print('------------------------------------------------');
   print('VALOR FINAL ESPERADO: ${formatarReais(resumo.saldo)}');
-  print('\nGASTOS POR CATEGORIA');
+
   if (resumo.despesasPorCategoria.isEmpty) {
     print('Nenhuma despesa cadastrada.');
   } else {
@@ -366,13 +366,13 @@ Future<void> sugestaoAoMeuPerfil() async {
     print('Seu saldo é de pelo menos R\$ 100,00. Parabéns!');
     print('• Considere destinar 30% do saldo para investimentos: ${formatarReais(investimento)}');
     print('• Considere destinar 20% para a reserva de emergência: ${formatarReais(reserva)}');
-    print('• Os 50% restantes ficam disponíveis para outros objetivos.');
+    print('• Os 50% restantes ficam disponíveis para outros objetivos. Use com sabedoria!');
   } else if (resumo.saldo >= 0) {
-    print('Procure economizar mais e controlar os gastos.');
-    print('Se possível, tente obter uma renda extra para aumentar seu saldo.');
+    print('Tente economizar e separe uma Reserva de Emegência. Evite gastos extremos.');
+    print('Se possível, busque obter uma renda extra para aumentar seu saldo.');
   } else {
     print('Seu saldo está negativo.');
-    print('Procure economizar, revisar seus gastos e evitar novas despesas não essenciais.');
+    print('Procure economizar, revisar seus gastos e evitar novas despesas não essenciais para sair do endividamento.');
   }
   print('================================================');
 }
