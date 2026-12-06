@@ -349,8 +349,7 @@ Future<void> sugestaoAoMeuPerfil() async {
   print('\nGASTOS POR CATEGORIA');
   if (resumo.despesasPorCategoria.isEmpty) {
     print('Nenhuma despesa cadastrada.');
-  } 
-  }
+  }}
   print('------------------------------------------------');
   print('SUGESTÃO PARA SUA ORGANIZAÇÃO FINANCEIRA');
 
@@ -368,9 +367,10 @@ Future<void> sugestaoAoMeuPerfil() async {
     print('Seu saldo está negativo.');
     print('Procure economizar, revisar seus gastos e evite');
     print('despesas não essenciais para não se endividar.');
-  }
+  }}
   print('================================================');
-}
+
+
 
 String formatarReais(double valor) {
   final partes = valor.abs().toStringAsFixed(2).split('.');
