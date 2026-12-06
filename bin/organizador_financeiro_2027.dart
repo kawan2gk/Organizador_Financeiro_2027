@@ -401,7 +401,6 @@ Future<void> sugestaoAoMeuPerfil() async {
   print('Total de Despesa: ${formatarReais(resumo.totalDespesas)}');
   print('VALOR FINAL ESPERADO: ${formatarReais(resumo.saldo)}');
 
-  print('\nGASTOS POR CATEGORIA');
 
   if (resumo.despesasPorCategoria.isEmpty) {
     print('Nenhuma despesa cadastrada.');
