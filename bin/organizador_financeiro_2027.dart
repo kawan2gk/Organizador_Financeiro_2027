@@ -368,11 +368,12 @@ Future<void> sugestaoAoMeuPerfil() async {
     print('• Considere destinar 20% para a reserva de emergência: ${formatarReais(reserva)}');
     print('• Os 50% restantes ficam disponíveis para outros objetivos. Use com sabedoria!');
   } else if (resumo.saldo >= 0) {
-    print('Tente economizar e separe uma Reserva de Emegência. Evite gastos extremos.');
-    print('Se possível, busque obter uma renda extra para aumentar seu saldo.');
+    print('Tente economizar e separe uma Reserva de Emegência.');
+    print(' Evite gastos extremos ou busque obter uma renda extra.');
   } else {
     print('Seu saldo está negativo.');
-    print('Procure economizar, revisar seus gastos e evitar novas despesas não essenciais para sair do endividamento.');
+    print('Procure economizar, revisar seus gastos e evite);
+    print('despesas não essenciais para não se endividar.');
   }
   print('================================================');
 }
