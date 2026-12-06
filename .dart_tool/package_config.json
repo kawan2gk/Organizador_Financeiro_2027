@@ -1,0 +1,14 @@
+{
+  "configVersion": 2,
+  "packages": [
+    {
+      "name": "organizador_financeiro_2027",
+      "rootUri": "../",
+      "packageUri": "lib/",
+      "languageVersion": "3.0"
+    }
+  ],
+  "generator": "pub",
+  "generatorVersion": "3.14.1",
+  "pubCache": "file:///C:/Users/User/AppData/Local/Pub/Cache"
+}
